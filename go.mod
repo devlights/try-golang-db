@@ -7,6 +7,7 @@ require (
 	github.com/fergusstrange/embedded-postgres v1.33.0
 	github.com/goforj/godump v1.9.0
 	github.com/jackc/pgx/v5 v5.9.2
+	github.com/jmoiron/sqlx v1.4.0
 	github.com/k0kubun/pp/v3 v3.5.1
 	github.com/lib/pq v1.11.2
 	github.com/mattn/go-sqlite3 v1.14.34
