@@ -32,6 +32,7 @@
 - [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite)
   - Pure Driver (modernc.org/sqlite のラッパー。GORM用のドライバなどが追加されている)
 - [sqlx](https://github.com/jmoiron/sqlx)
+  - [17.sqlx](./17.sqlx) では、`GetContext` で件数を取得し、`SelectContext` で複数行を構造体のスライスに読み込みます。`go test -v ./17.sqlx` でインメモリの SQLite を使った例を実行できます。
 - [sqlc](https://github.com/sqlc-dev/sqlc)
 - [uptrace/bun](https://github.com/uptrace/bun)
   - [GoのSQLファーストORM「bun」が最高すぎたのでGORM・entとベンチマーク比較してみた](https://zenn.dev/nonejp/articles/a16f3dcd365d0e)
